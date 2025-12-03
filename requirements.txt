@@ -1,0 +1,9 @@
+agno
+ddgs
+pyLast
+chromadb
+sqlalchemy
+fastapi
+openai
+google-genai
+pypdf
